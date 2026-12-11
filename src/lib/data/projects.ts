@@ -10,6 +10,10 @@ import cyreneImg2 from '$lib/assets/images/works/cyrene-2.png';
 import erebrusImg from '$lib/assets/images/works/erebrus-1.png';
 import hailcubeImg from '$lib/assets/images/works/hailcube-1.png';
 import hailcubeImg2 from '$lib/assets/images/works/hailcube-2.png';
+import putupImg from '$lib/assets/images/works/putup-1.png';
+import putupImg2 from '$lib/assets/images/works/putup-2.png';
+import slingImg from '$lib/assets/images/works/sling-1.png';
+import slingImg2 from '$lib/assets/images/works/sling-2.png';
 import playgroundImg from '$lib/assets/images/works/playground.jpg';
 
 export type Tag = 'web3' | 'svelte' | 'react' | 'ai';
@@ -33,6 +37,40 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+	{
+		id: 7,
+		title: 'PutUp',
+		slug: 'putup',
+		image: putupImg,
+		images: [putupImg, putupImg2],
+		year: '2026',
+		category: 'Svelte / Web3',
+		liveUrl: 'https://tryputup.vercel.app/',
+		date: '2026',
+		services: ['SvelteKit', 'Solana', 'AI'],
+		description:
+			'Prediction markets for crypto calls, running on Solana devnet with test USDC. Stake on your own call, or paste a post from X and AI pulls out the coin, target and deadline so you can bet against it. Markets settle on the CoinGecko price, and winners split the pool.',
+		tagline: 'Crypto calls you have to put money behind.',
+		bgcolor: '#FCE6DC',
+		tags: ['web3', 'svelte', 'ai']
+	},
+	{
+		id: 8,
+		title: 'Sling',
+		slug: 'sling',
+		image: slingImg,
+		images: [slingImg, slingImg2],
+		year: '2026',
+		category: 'Svelte / Web App',
+		liveUrl: 'https://slingfiles.vercel.app/',
+		date: '2026',
+		services: ['Svelte', 'TypeScript', 'WebRTC', 'PWA'],
+		description:
+			'A free browser app for moving files between a phone and a laptop. Scan a QR code to link the two, then send photos, videos and documents either way over a direct, encrypted connection. No cable, no account, and nothing is uploaded or stored.',
+		tagline: 'Phone to laptop file transfer, with one QR scan.',
+		bgcolor: '#E0E7FF',
+		tags: ['svelte']
+	},
 	{
 		id: 4,
 		title: 'Cyrene AI',
